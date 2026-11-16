@@ -1,0 +1,66 @@
+/* =========================================================
+   FISCOGEF EXPERTISE — tout le contenu modifiable du site est ici.
+   Pour changer un numéro, un texte ou une question : modifiez ce
+   fichier puis enregistrez. Ne touchez pas aux autres fichiers.
+   « à confirmer » = information pas encore donnée par le client.
+   Source des infos : affiche du cabinet (novembre 2026).
+   ========================================================= */
+
+const SITE = {
+  nom: 'FISCOGEF Expertise',
+  agrement: 'Agrément par arrêté N°2020/020/METFIP/CAB/SG/SE-CPO',
+  // Numéro WhatsApp au format international SANS + ni espaces (à confirmer : lequel des deux est sur WhatsApp)
+  whatsapp: '22893354003',
+  telephone1: '+228 93 35 40 03',
+  telephone2: '+228 93 76 88 39',
+  tel1Lien: '+22893354003',
+  tel2Lien: '+22893768839',
+  email: 'contact@fiscogefexpertise.com',
+  siteWeb: 'fiscogefexpertise.com',
+  academie: 'academy.fiscogefexpertise.com',
+  ville: 'Lomé',
+  quartier: 'Adidogomé',
+  adresse: 'Adidogomé Doganto, dans la 1ère voie avant le Super Marché « Le Champion », Lomé',
+  adresseCourte: 'Adidogomé Doganto, Lomé',
+  carte: 'https://www.google.com/maps/search/?api=1&query=Adidogom%C3%A9+Doganto+Lom%C3%A9',
+  horaires: 'à confirmer',
+  // Réseaux : le cabinet est « fiscogef expertise » sur l'affiche ; liens à donner par le client
+  reseaux: { facebook: '', instagram: '', tiktok: '', linkedin: '' },
+  url: 'https://alexcruss.github.io/fiscogef/',
+  portfolio: 'https://pierredegboevi.com',
+  realisation: 'Pierre Kossi DEGBOEVI'
+};
+
+/* Les 4 engagements de l'affiche */
+const AVANTAGES = [
+  { icone: 'bouclier', titre: 'Éviter les pénalités coûteuses', texte: 'Des états financiers remis dans les délais, pour ne pas payer d\'amendes évitables.' },
+  { icone: 'loupe', titre: 'Transparence et fiabilité', texte: 'Des comptes clairs, que vous pouvez montrer à votre banque, à vos associés et à l\'administration.' },
+  { icone: 'horloge', titre: 'Gain de temps', texte: 'Vous gardez votre temps pour votre activité, nous nous occupons de vos comptes.' },
+  { icone: 'coche', titre: 'Service rapide et conforme', texte: 'Un travail rapide, conforme aux normes en vigueur.' }
+];
+
+/* Prestations. « confirme: false » affiche « à confirmer » sur la carte. */
+const SERVICES = [
+  { icone: 'document', titre: 'États financiers', texte: 'Établissement et mise en conformité de vos états financiers annuels, pour éviter les pénalités.', confirme: true },
+  { icone: 'chapeau', titre: 'Académie FISCOGEF', texte: 'Des formations proposées sur academy.fiscogefexpertise.com.', confirme: true, lien: 'https://academy.fiscogefexpertise.com' },
+  { icone: 'calcul', titre: 'Comptabilité et fiscalité', texte: 'Tenue de comptabilité, déclarations fiscales et sociales, conseil.', confirme: false },
+  { icone: 'dossier', titre: 'Autres prestations', texte: 'La liste complète des prestations sera ajoutée avec le cabinet.', confirme: false }
+];
+
+/* Comment se passe la prise de contact */
+const ETAPES = [
+  { titre: 'Vous nous écrivez', texte: 'Un message sur WhatsApp ou un appel. Dites-nous quelle est votre activité.' },
+  { titre: 'Nous échangeons', texte: 'Nous voyons ensemble ce qu\'il faut produire et à quelle date.' },
+  { titre: 'Vous êtes en règle', texte: 'Vos états financiers sont prêts et conformes aux normes en vigueur.' }
+];
+
+/* Types de besoin proposés dans le formulaire */
+const BESOINS = ['États financiers', 'Formation (Académie)', 'Comptabilité / fiscalité', 'Autre demande'];
+
+const FAQ = [
+  { q: 'Comment contacter FISCOGEF Expertise ?', r: 'Par WhatsApp ou par téléphone au +228 93 35 40 03 ou au +228 93 76 88 39, ou par e-mail à contact@fiscogefexpertise.com.' },
+  { q: 'Où se trouve le cabinet ?', r: 'À Adidogomé Doganto, Lomé, dans la 1ère voie avant le Super Marché « Le Champion ».' },
+  { q: 'Pourquoi confier mes états financiers à un cabinet ?', r: 'Pour les remettre à temps, avec des comptes fiables et conformes aux normes en vigueur, et éviter ainsi les pénalités.' },
+  { q: 'Combien coûte une prestation ?', r: 'Le prix dépend de votre activité et du travail à faire. Écrivez-nous sur WhatsApp : nous vous répondons avec un devis.' },
+  { q: 'Proposez-vous des formations ?', r: 'Oui, sur academy.fiscogefexpertise.com.' }
+];

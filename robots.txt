@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alexcruss.github.io/fiscogef/sitemap.xml

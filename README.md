@@ -1,0 +1,53 @@
+# FISCOGEF Expertise — site vitrine
+
+Site vitrine de **FISCOGEF Expertise**, cabinet agréé à Adidogomé (Lomé), construit à partir de l'affiche « Confiez-nous vos états financiers & évitez les pénalités ». Les visiteurs voient les engagements du cabinet, les services, les questions fréquentes, et écrivent sur WhatsApp avec un message déjà rempli (bouton ou formulaire).
+
+- Adresse prévue : https://alexcruss.github.io/fiscogef/ (pas encore publié)
+- Source des infos : l'affiche reçue le 16/11/2026 (`img/affiche-source.webp`). Le site fiscogefexpertise.com n'a pas pu être lu (erreur 403), les services n'ont donc pas été repris de là.
+- Couleurs de l'affiche : bleu #0a5a9c, rouge #e30722, bleu marine #0b2a4a. Police Poppins.
+
+## Pour… / Modifier
+
+| Pour… | Modifier |
+|---|---|
+| Numéros, e-mail, adresse, horaires, lien de la carte | `js/data.js` → `SITE` (`whatsapp` au format `228XXXXXXXX`) |
+| Les 4 engagements | `js/data.js` → `AVANTAGES` |
+| Services (`confirme: true` retire le badge « À confirmer ») | `js/data.js` → `SERVICES` |
+| Étapes de prise de contact | `js/data.js` → `ETAPES` |
+| Choix du formulaire | `js/data.js` → `BESOINS` |
+| Questions fréquentes | `js/data.js` → `FAQ` (et le bloc FAQPage dans `index.html`) |
+| Couleurs | `css/style.css` (variables en haut) |
+| Refaire logo, favicon, aperçu | `py outils/images.py` |
+
+## À demander au client
+
+- [ ] Lequel des deux numéros (93 35 40 03 ou 93 76 88 39) est sur WhatsApp ? Le site utilise le premier
+- [ ] Adresse : l'affiche dit « dans la 1ère vons avant le Super Marché Le Champion » (lu « voie »), confirmer le texte exact
+- [ ] Horaires d'ouverture
+- [ ] Liste réelle des prestations (comptabilité, fiscalité, audit, déclarations, conseil…) : seules « États financiers » et « Académie » viennent de l'affiche
+- [ ] Logo en haute définition ou SVG (celui du site est extrait de l'affiche, 56 px de large à l'origine)
+- [ ] Liens des réseaux (Facebook, Instagram, TikTok, LinkedIn : l'affiche indique « fiscogef expertise »)
+- [ ] Photos du cabinet ou de l'équipe, noms des experts
+- [ ] Le cabinet a déjà fiscogefexpertise.com : dire si ce site remplace l'ancien, s'ajoute, ou doit passer sur ce domaine
+- [ ] Confirmer le numéro de l'agrément (N°2020/020/METFIP/CAB/SG/SE-CPO) et l'accord pour l'afficher
+- [ ] Tarifs ou « sur devis »
+
+## Technique
+
+HTML, CSS et JavaScript sans dépendance ni compilation. Pas de `alert()` / `confirm()`. Menu téléphone, FAQ en `<details>`, apparition au défilement (désactivée si « réduire les animations »). Référencement : title, description, canonical, Open Graph, données structurées `AccountingService` + `WebSite` + `FAQPage`, `sitemap.xml`, `robots.txt`.
+
+Test local : `py -m http.server 8132` dans ce dossier, puis http://localhost:8132
+
+## Publication (GitHub Pages, compte alexcruss)
+
+1. Créer le dépôt `fiscogef`, y pousser ce dossier sur `main`.
+2. Settings → Pages → Source : **GitHub Actions** (workflow `.github/workflows/static.yml`).
+3. Messages de commit en français.
+
+## Google
+
+1. Search Console → `https://alexcruss.github.io/fiscogef/` → balise HTML → la coller dans `index.html` (emplacement commenté).
+2. Envoyer `sitemap.xml`, puis « Demander l'indexation ».
+3. Google Business Profile : à créer par le client (catégorie « Expert-comptable », Adidogomé, Lomé).
+
+Après une modification de `css/style.css` ou de `js/`, augmenter le numéro `?v=` dans `index.html`.
