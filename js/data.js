@@ -27,8 +27,9 @@ const SITE = {
   // Réseaux : le cabinet est « fiscogef expertise » sur l'affiche ; liens à donner par le client
   reseaux: { facebook: '', instagram: '', tiktok: '', linkedin: '' },
   url: 'https://alexcruss.github.io/fiscogef/',
-  portfolio: 'https://pierredegboevi.com',
-  realisation: 'Pierre Kossi DEGBOEVI'
+  // Pied de page « Réalisation : … » (nom affiché + lien)
+  portfolio: 'https://produits.pierredegboevi.com',
+  realisation: 'DEKOPI GOLD'
 };
 
 /* Les 4 engagements de l'affiche */
