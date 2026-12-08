@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="css/style.css?v=2">
+<link rel="stylesheet" href="css/style.css?v=3">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -121,18 +121,10 @@
         <ul class="hero-reperes" id="reperes"></ul>
       </div>
       <div class="hero-visuel" aria-hidden="true">
-        <svg viewBox="0 0 360 400" class="doc">
-          <rect x="40" y="20" width="250" height="330" rx="18" fill="#fff"/>
-          <rect x="62" y="46" width="120" height="12" rx="6" fill="#0b2a4a"/>
-          <rect x="62" y="68" width="80" height="8" rx="4" fill="#c9d6e3"/>
-          <g fill="#0a5a9c"><rect x="68" y="230" width="28" height="70" rx="5"/><rect x="108" y="196" width="28" height="104" rx="5"/><rect x="148" y="158" width="28" height="142" rx="5"/></g>
-          <rect x="188" y="124" width="28" height="176" rx="5" fill="#e30722"/>
-          <rect x="228" y="100" width="28" height="200" rx="5" fill="#0a5a9c"/>
-          <path d="M62 318h196" stroke="#c9d6e3" stroke-width="3" stroke-linecap="round"/>
-          <path d="M66 140l50-34 40 20 90-58" fill="none" stroke="#e30722" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="282" cy="298" r="52" fill="#e30722"/>
-          <path d="M258 298l17 17 31-34" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
+        <div class="hero-photo">
+          <img src="img/photos/etats-financiers-480.webp" srcset="img/photos/etats-financiers-480.webp 480w, img/photos/etats-financiers-736.webp 736w" sizes="(max-width: 820px) 260px, 440px" width="736" height="736" alt="" fetchpriority="high" decoding="async">
+          <span class="hero-coche"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+        </div>
       </div>
     </div>
   </section>
@@ -143,7 +135,10 @@
         <p class="sur">Avec nous</p>
         <h2>Vos comptes en règle, sans perdre de temps</h2>
       </header>
-      <div id="avantages" class="cartes cartes-4"></div>
+      <div class="duo">
+        <figure class="photo"><img src="img/photos/equipe-conseil-480.webp" srcset="img/photos/equipe-conseil-480.webp 480w, img/photos/equipe-conseil-735.webp 735w" sizes="(max-width: 980px) 100vw, 520px" width="735" height="414" alt="" loading="lazy" decoding="async"></figure>
+        <div id="avantages" class="cartes cartes-2"></div>
+      </div>
     </div>
   </section>
 
@@ -157,13 +152,28 @@
     </div>
   </section>
 
+  <section class="sec academie" aria-labelledby="academie-titre">
+    <div class="wrap duo">
+      <figure class="photo"><img src="img/photos/formation-academie-480.webp" srcset="img/photos/formation-academie-480.webp 480w, img/photos/formation-academie-960.webp 960w" sizes="(max-width: 980px) 100vw, 560px" width="960" height="634" alt="" loading="lazy" decoding="async"></figure>
+      <div>
+        <p class="sur">Académie FISCOGEF</p>
+        <h2 id="academie-titre">Se former avec le cabinet</h2>
+        <p class="academie-texte">FISCOGEF Expertise propose aussi des formations, sur sa plateforme en ligne.</p>
+        <a class="btn btn-rouge" href="https://academy.fiscogefexpertise.com" target="_blank" rel="noopener">Voir les formations</a>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" aria-labelledby="etapes-titre">
     <div class="wrap">
       <header class="sec-head">
         <p class="sur">En 3 étapes</p>
         <h2 id="etapes-titre">Comment ça se passe</h2>
       </header>
-      <ol id="etapes" class="etapes"></ol>
+      <div class="duo duo-inverse">
+        <ol id="etapes" class="etapes etapes-col"></ol>
+        <figure class="photo"><img src="img/photos/reunion-clients-480.webp" srcset="img/photos/reunion-clients-480.webp 480w, img/photos/reunion-clients-735.webp 735w" sizes="(max-width: 980px) 100vw, 520px" width="735" height="490" alt="" loading="lazy" decoding="async"></figure>
+      </div>
     </div>
   </section>
 
@@ -263,6 +273,6 @@
 </a>
 
 <script src="js/data.js?v=3"></script>
-<script src="js/main.js?v=2"></script>
+<script src="js/main.js?v=3"></script>
 </body>
 </html>

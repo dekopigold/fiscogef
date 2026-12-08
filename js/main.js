@@ -140,6 +140,7 @@
     reveler($$('#avantages .carte'), 100, 4);
     reveler($$('#services-liste .carte'), 100, 4);
     reveler($$('.etapes li'), 120, 3);
+    reveler($$('.photo'), 0);
     reveler($$('.contact-in > *'), 120, 2);
   }
 

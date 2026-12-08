@@ -19,6 +19,7 @@ Site vitrine de **FISCOGEF Expertise**, cabinet agréé à Adidogomé (Lomé), c
 | Étapes de prise de contact | `js/data.js` → `ETAPES` |
 | Choix du formulaire | `js/data.js` → `BESOINS` |
 | Questions fréquentes | `js/data.js` → `FAQ` (et le bloc FAQPage dans `index.html`) |
+| Photos (accueil, Pourquoi nous, Académie, étapes) | `img/photos/` : chaque photo existe en 480 px et en grande taille (WebP) ; remplacer les deux fichiers en gardant le même nom |
 | Plan Google Maps intégré | `index.html` → `<iframe>` dans `#contact` (même recherche que `SITE.carte`) |
 | Couleurs | `css/style.css` (variables en haut) |
 | Refaire logo, favicon, aperçu | `py outils/images.py` |
@@ -31,7 +32,7 @@ Site vitrine de **FISCOGEF Expertise**, cabinet agréé à Adidogomé (Lomé), c
 - [ ] Liste réelle des prestations (comptabilité, fiscalité, audit, déclarations, conseil…) : seules « États financiers » et « Académie » viennent de l'affiche
 - [ ] Logo en haute définition ou SVG (celui du site est extrait de l'affiche, 56 px de large à l'origine)
 - [ ] Liens des réseaux (Facebook, Instagram, TikTok, LinkedIn : l'affiche indique « fiscogef expertise »)
-- [ ] Photos du cabinet ou de l'équipe, noms des experts
+- [ ] Photos du cabinet ou de l'équipe, noms des experts (les 4 photos actuelles, reçues le 08/12/2026, sont des illustrations génériques : `alt` vide, aucune légende ne les présente comme l'équipe)
 - [ ] Le cabinet a déjà fiscogefexpertise.com : dire si ce site remplace l'ancien, s'ajoute, ou doit passer sur ce domaine
 - [ ] Confirmer le numéro de l'agrément (N°2020/020/METFIP/CAB/SG/SE-CPO) et l'accord pour l'afficher
 - [ ] Tarifs ou « sur devis »
