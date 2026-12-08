@@ -102,6 +102,25 @@
     });
     $$('a', nav).forEach(function (a) { a.addEventListener('click', fermer); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fermer(); });
+
+    // Lien du menu souligné selon la section affichée
+    var liens = $$('a[href^="#"]', nav);
+    function marquer(id) {
+      liens.forEach(function (a) {
+        var oui = a.getAttribute('href') === '#' + id;
+        a.classList.toggle('actif', oui);
+        a.setAttribute('aria-current', oui ? 'true' : 'false');
+      });
+    }
+    if ('IntersectionObserver' in window) {
+      var obs = new IntersectionObserver(function (entrees) {
+        entrees.forEach(function (e) { if (e.isIntersecting) marquer(e.target.id); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      liens.forEach(function (a) {
+        var s = document.querySelector(a.getAttribute('href'));
+        if (s) obs.observe(s);
+      });
+    }
   }
 
   /* ---------- Formulaire → WhatsApp ---------- */
