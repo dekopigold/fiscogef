@@ -19,6 +19,7 @@
     document: '<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/>',
     chapeau: '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/><path d="M22 9v6"/>',
     calcul: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 11h2M12 11h2M16 11h0M8 15h2M12 15h2M8 18h2M12 18h2"/>',
+    ordi: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/>',
     dossier: '<path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>'
   };
   function icone(nom) {
@@ -79,7 +80,7 @@
       return '<article class="carte' + (s.confirme ? '' : ' a-confirmer') + '">' +
         (s.confirme ? '' : '<span class="badge">À confirmer</span>') +
         icone(s.icone) + '<h3>' + esc(s.titre) + '</h3><p>' + esc(s.texte) + '</p>' +
-        (s.lien ? '<a class="carte-lien" href="' + esc(s.lien) + '" target="_blank" rel="noopener">Voir les formations →</a>' : '') +
+        (s.lien ? '<a class="carte-lien" href="' + esc(s.lien) + '" target="_blank" rel="noopener">' + esc(s.lienTexte || 'En savoir plus →') + '</a>' : '') +
         '</article>';
     }).join('');
     $('#etapes').innerHTML = ETAPES.map(function (e) {

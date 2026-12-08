@@ -29,9 +29,9 @@ Site vitrine de **FISCOGEF Expertise**, cabinet agréé à Adidogomé (Lomé), c
 - [ ] Lequel des deux numéros (93 35 40 03 ou 93 76 88 39) est sur WhatsApp ? Le site utilise le premier
 - [ ] Adresse : l'affiche dit « dans la 1ère vons avant le Super Marché Le Champion » (lu « voie »), confirmer le texte exact
 - [ ] Horaires d'ouverture
-- [ ] Liste réelle des prestations (comptabilité, fiscalité, audit, déclarations, conseil…) : seules « États financiers » et « Académie » viennent de l'affiche
+- [ ] Liste réelle des prestations (comptabilité, fiscalité, audit, déclarations, conseil…) : « États financiers » et « Académie » viennent de l'affiche, « Installation de logiciels » d'une publication TikTok du cabinet
 - [ ] Logo en haute définition ou SVG (celui du site est extrait de l'affiche, 56 px de large à l'origine)
-- [ ] Liens des réseaux (Facebook, Instagram, TikTok, LinkedIn : l'affiche indique « fiscogef expertise »)
+- [ ] Liens des réseaux Facebook, Instagram, LinkedIn (TikTok ajouté le 08/12/2026 : @fiscogef_expertise)
 - [ ] Photos du cabinet ou de l'équipe, noms des experts (les 4 photos actuelles, reçues le 08/12/2026, sont des illustrations génériques : `alt` vide, aucune légende ne les présente comme l'équipe)
 - [ ] Le cabinet a déjà fiscogefexpertise.com : dire si ce site remplace l'ancien, s'ajoute, ou doit passer sur ce domaine
 - [ ] Confirmer le numéro de l'agrément (N°2020/020/METFIP/CAB/SG/SE-CPO) et l'accord pour l'afficher

@@ -219,3 +219,4 @@ h1, h2, h3 { line-height: 1.15; margin: 0; color: var(--marine); }
   html { scroll-behavior: auto; }
   * { transition: none !important; animation: none !important; }
 }
+.footer-mentions { white-space: pre-line; }

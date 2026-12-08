@@ -3,12 +3,15 @@
    Pour changer un numéro, un texte ou une question : modifiez ce
    fichier puis enregistrez. Ne touchez pas aux autres fichiers.
    « à confirmer » = information pas encore donnée par le client.
-   Source des infos : affiche du cabinet (novembre 2026).
+   Source des infos : affiche du cabinet (novembre 2026) et publication TikTok
+   du cabinet sur l'installation de logiciels (décembre 2026).
    ========================================================= */
 
 const SITE = {
   nom: 'FISCOGEF Expertise',
   agrement: 'Agrément par arrêté N°2020/020/METFIP/CAB/SG/SE-CPO',
+  // Forme juridique et immatriculation (en-tête des visuels TikTok du cabinet)
+  mentions: 'Cabinet FISCOGEF Expertise SARL U\nRCCM TG-LFW-01-2024-M-10536\nN° CFE 06922PM2017/2024',
   // Numéro WhatsApp au format international SANS + ni espaces (à confirmer : lequel des deux est sur WhatsApp)
   whatsapp: '22893354003',
   telephone1: '+228 93 35 40 03',
@@ -26,9 +29,9 @@ const SITE = {
   // Horaires : tant que c'est « à confirmer », la ligne n'apparaît pas sur le site.
   // Exemple : 'Lun – Ven : 8h – 18h · Sam : 9h – 13h'
   horaires: 'à confirmer',
-  // Réseaux : le cabinet est « fiscogef expertise » sur l'affiche ; liens à donner par le client.
+  // Réseaux : TikTok trouvé le 08/12/2026 (@fiscogef_expertise) ; les autres liens sont à donner par le client.
   // Seuls les liens remplis s'affichent (adresse complète du profil, pas l'accueil du réseau).
-  reseaux: { facebook: '', instagram: '', tiktok: '', linkedin: '' },
+  reseaux: { facebook: '', instagram: '', tiktok: 'https://www.tiktok.com/@fiscogef_expertise', linkedin: '' },
   url: 'https://dekopigold.github.io/fiscogef/',
   // Pied de page « Réalisation : … » (nom affiché + lien)
   portfolio: 'https://produits.pierredegboevi.com',
@@ -53,9 +56,9 @@ const AVANTAGES = [
 /* Prestations. « confirme: false » affiche « à confirmer » sur la carte. */
 const SERVICES = [
   { icone: 'document', titre: 'États financiers', texte: 'Établissement et mise en conformité de vos états financiers annuels, pour éviter les pénalités.', confirme: true },
-  { icone: 'chapeau', titre: 'Académie FISCOGEF', texte: 'Des formations proposées sur academy.fiscogefexpertise.com.', confirme: true, lien: 'https://academy.fiscogefexpertise.com' },
+  { icone: 'chapeau', titre: 'Académie FISCOGEF', texte: 'Des formations proposées sur academy.fiscogefexpertise.com.', confirme: true, lien: 'https://academy.fiscogefexpertise.com', lienTexte: 'Voir les formations →' },
   { icone: 'calcul', titre: 'Comptabilité et fiscalité', texte: 'Tenue de comptabilité, déclarations fiscales et sociales, conseil.', confirme: false },
-  { icone: 'dossier', titre: 'Autres prestations', texte: 'La liste complète des prestations sera ajoutée avec le cabinet.', confirme: false }
+  { icone: 'ordi', titre: 'Installation de logiciels', texte: 'Installation et configuration des logiciels adaptés à votre activité, avec un suivi personnalisé.', confirme: true, lien: 'https://www.tiktok.com/@fiscogef_expertise/photo/7706134544512027922', lienTexte: 'Voir sur TikTok →' }
 ];
 
 /* Comment se passe la prise de contact */
@@ -66,7 +69,7 @@ const ETAPES = [
 ];
 
 /* Types de besoin proposés dans le formulaire */
-const BESOINS = ['États financiers', 'Formation (Académie)', 'Comptabilité / fiscalité', 'Autre demande'];
+const BESOINS = ['États financiers', 'Formation (Académie)', 'Comptabilité / fiscalité', 'Installation de logiciels', 'Autre demande'];
 
 const FAQ = [
   { q: 'Comment contacter FISCOGEF Expertise ?', r: 'Par WhatsApp ou par téléphone au +228 93 35 40 03 ou au +228 93 76 88 39, ou par e-mail à contact@fiscogefexpertise.com.' },
