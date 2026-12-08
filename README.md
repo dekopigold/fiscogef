@@ -2,7 +2,7 @@
 
 Site vitrine de **FISCOGEF Expertise**, cabinet agréé à Adidogomé (Lomé), construit à partir de l'affiche « Confiez-nous vos états financiers & évitez les pénalités ». Les visiteurs voient les engagements du cabinet, les services, les questions fréquentes, et écrivent sur WhatsApp avec un message déjà rempli (bouton ou formulaire).
 
-- Adresse prévue : https://alexcruss.github.io/fiscogef/ (pas encore publié)
+- Adresse prévue : https://dekopigold.github.io/fiscogef/ (en ligne)
 - Source des infos : l'affiche reçue le 16/11/2026 (`img/affiche-source.webp`). Le site fiscogefexpertise.com n'a pas pu être lu (erreur 403), les services n'ont donc pas été repris de là.
 - Couleurs de l'affiche : bleu #0a5a9c, rouge #e30722, bleu marine #0b2a4a. Police Poppins.
 
@@ -11,11 +11,15 @@ Site vitrine de **FISCOGEF Expertise**, cabinet agréé à Adidogomé (Lomé), c
 | Pour… | Modifier |
 |---|---|
 | Numéros, e-mail, adresse, horaires, lien de la carte | `js/data.js` → `SITE` (`whatsapp` au format `228XXXXXXXX`) |
+| Horaires (ligne masquée tant que « à confirmer ») | `js/data.js` → `SITE.horaires` |
+| Réseaux (seuls les liens de profil remplis s'affichent dans le pied de page) | `js/data.js` → `SITE.reseaux` |
+| Les 3 repères sous les boutons de l'accueil | `js/data.js` → `REPERES` |
 | Les 4 engagements | `js/data.js` → `AVANTAGES` |
 | Services (`confirme: true` retire le badge « À confirmer ») | `js/data.js` → `SERVICES` |
 | Étapes de prise de contact | `js/data.js` → `ETAPES` |
 | Choix du formulaire | `js/data.js` → `BESOINS` |
 | Questions fréquentes | `js/data.js` → `FAQ` (et le bloc FAQPage dans `index.html`) |
+| Plan Google Maps intégré | `index.html` → `<iframe>` dans `#contact` (même recherche que `SITE.carte`) |
 | Couleurs | `css/style.css` (variables en haut) |
 | Refaire logo, favicon, aperçu | `py outils/images.py` |
 
@@ -32,13 +36,18 @@ Site vitrine de **FISCOGEF Expertise**, cabinet agréé à Adidogomé (Lomé), c
 - [ ] Confirmer le numéro de l'agrément (N°2020/020/METFIP/CAB/SG/SE-CPO) et l'accord pour l'afficher
 - [ ] Tarifs ou « sur devis »
 
+## Ce qui a été repris de cabinetpeg.com (08/12/2026)
+
+- Repris : repères de réassurance sous les boutons, plan intégré dans le contact, horaires dans le contact et le pied de page, pied de page en colonnes (navigation, contacts, réseaux).
+- Évité : logo de 1,7 Mo (ici le logo fait 6 Ko, en 2x de sa taille affichée), adresse canonique différente de l'adresse réelle, liens de réseaux vers l'accueil du réseau, promesses absolues (« 100 % », « 0 pénalité »), texte coupé sur petit téléphone (titre testé à 320 px).
+
 ## Technique
 
 HTML, CSS et JavaScript sans dépendance ni compilation. Pas de `alert()` / `confirm()`. Menu téléphone, FAQ en `<details>`, apparition au défilement (désactivée si « réduire les animations »). Référencement : title, description, canonical, Open Graph, données structurées `AccountingService` + `WebSite` + `FAQPage`, `sitemap.xml`, `robots.txt`.
 
 Test local : `py -m http.server 8132` dans ce dossier, puis http://localhost:8132
 
-## Publication (GitHub Pages, compte alexcruss)
+## Publication (GitHub Pages, compte dekopigold)
 
 1. Créer le dépôt `fiscogef`, y pousser ce dossier sur `main`.
 2. Settings → Pages → Source : **GitHub Actions** (workflow `.github/workflows/static.yml`).
@@ -46,7 +55,7 @@ Test local : `py -m http.server 8132` dans ce dossier, puis http://localhost:813
 
 ## Google
 
-1. Search Console → `https://alexcruss.github.io/fiscogef/` → balise HTML → la coller dans `index.html` (emplacement commenté).
+1. Search Console → `https://dekopigold.github.io/fiscogef/` → balise HTML → la coller dans `index.html` (emplacement commenté).
 2. Envoyer `sitemap.xml`, puis « Demander l'indexation ».
 3. Google Business Profile : à créer par le client (catégorie « Expert-comptable », Adidogomé, Lomé).
 

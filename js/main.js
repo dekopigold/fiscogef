@@ -39,6 +39,26 @@
     $$('[data-carte]').forEach(function (el) { el.href = SITE.carte; });
     $$('[data-portfolio]').forEach(function (el) { el.href = SITE.portfolio; el.textContent = SITE.realisation; });
     var an = $('#annee'); if (an) an.textContent = new Date().getFullYear();
+    // Horaires : affichés seulement quand le client les a donnés
+    var h = (SITE.horaires || '').trim();
+    if (h && !/confirmer/i.test(h)) $$('[data-si-horaires]').forEach(function (el) { el.hidden = false; });
+  }
+
+  /* ---------- Repères et réseaux (seuls les liens remplis s'affichent) ---------- */
+  var RESEAUX = {
+    facebook: { nom: 'Facebook', d: '<path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/>' },
+    instagram: { nom: 'Instagram', d: '<rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.5"/><circle cx="17" cy="7" r=".8"/>' },
+    tiktok: { nom: 'TikTok', d: '<path d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 4c.5 2.5 2.3 4 5 4"/>' },
+    linkedin: { nom: 'LinkedIn', d: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 10.5V16M8 8v.01M11.5 16v-5.5M11.5 13c0-1.5 1-2.5 2.3-2.5S16 11.5 16 13v3"/>' }
+  };
+  function reperesEtReseaux() {
+    var r = $('#reperes');
+    if (r && typeof REPERES !== 'undefined') r.innerHTML = REPERES.map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('');
+    var box = $('#reseaux'), res = SITE.reseaux || {};
+    if (!box) return;
+    box.innerHTML = Object.keys(RESEAUX).filter(function (k) { return /^https?:\/\/[^/]+\/.+/.test(res[k] || ''); }).map(function (k) {
+      return '<a href="' + esc(res[k]) + '" target="_blank" rel="noopener" aria-label="' + RESEAUX[k].nom + '"><svg viewBox="0 0 24 24" aria-hidden="true">' + RESEAUX[k].d + '</svg></a>';
+    }).join('');
   }
 
   function lienWhatsApp(message) {
@@ -124,6 +144,7 @@
   }
 
   remplirTextes();
+  reperesEtReseaux();
   dessinerCartes();
   liensWhatsApp();
   menu();

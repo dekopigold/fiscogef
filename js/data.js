@@ -23,14 +23,24 @@ const SITE = {
   adresse: 'Adidogomé Doganto, dans la 1ère voie avant le Super Marché « Le Champion », Lomé',
   adresseCourte: 'Adidogomé Doganto, Lomé',
   carte: 'https://www.google.com/maps/search/?api=1&query=Adidogom%C3%A9+Doganto+Lom%C3%A9',
+  // Horaires : tant que c'est « à confirmer », la ligne n'apparaît pas sur le site.
+  // Exemple : 'Lun – Ven : 8h – 18h · Sam : 9h – 13h'
   horaires: 'à confirmer',
-  // Réseaux : le cabinet est « fiscogef expertise » sur l'affiche ; liens à donner par le client
+  // Réseaux : le cabinet est « fiscogef expertise » sur l'affiche ; liens à donner par le client.
+  // Seuls les liens remplis s'affichent (adresse complète du profil, pas l'accueil du réseau).
   reseaux: { facebook: '', instagram: '', tiktok: '', linkedin: '' },
-  url: 'https://alexcruss.github.io/fiscogef/',
+  url: 'https://dekopigold.github.io/fiscogef/',
   // Pied de page « Réalisation : … » (nom affiché + lien)
   portfolio: 'https://produits.pierredegboevi.com',
   realisation: 'DEKOPI GOLD'
 };
+
+/* Repères sous les boutons de l'accueil (rester factuel : pas de « 100 % » ni de « zéro pénalité ») */
+const REPERES = [
+  'Cabinet agréé par arrêté (2020)',
+  'Normes SYSCOHADA révisé',
+  'Devis sur WhatsApp'
+];
 
 /* Les 4 engagements de l'affiche */
 const AVANTAGES = [
