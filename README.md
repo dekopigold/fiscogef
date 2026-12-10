@@ -47,6 +47,7 @@ Site vitrine de **FISCOGEF Expertise**, cabinet agréé à Adidogomé (Lomé), c
 HTML, CSS et JavaScript sans dépendance ni compilation. Pas de `alert()` / `confirm()`. Menu téléphone, FAQ en `<details>`, apparition au défilement (désactivée si « réduire les animations »). Référencement : title, description, canonical, Open Graph, données structurées `AccountingService` + `WebSite` + `FAQPage`, `sitemap.xml`, `robots.txt`.
 
 Test local : `py -m http.server 8132` dans ce dossier, puis http://localhost:8132
+- Animations : `css/animations-pme.css` et `js/animations-pme.js` (sans bibliothèque, environ 4 Ko compressés), réglés sur la balise `<script>` en bas de `index.html`. Ajoutés : bouton magnétique, halo et carte inclinée sur les cartes, curseur (anneau rouge), menu déroulant des services sous « Services » (construit depuis `SERVICES` de `js/data.js`), boutons qui s'enfoncent à l'appui, bouton retour en haut. Les effets liés à la souris ne tournent que sur ordinateur ; rien ne bouge si le téléphone demande moins d'animations. Le reste (menu collant, apparition, défilement doux, survol) existait déjà.
 
 ## Publication (GitHub Pages, compte dekopigold)
 

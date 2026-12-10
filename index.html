@@ -26,7 +26,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/animations-pme.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -89,7 +90,11 @@
     <nav id="nav" class="nav" aria-label="Menu principal">
       <a href="#accueil">Accueil</a>
       <a href="#pourquoi">Pourquoi nous</a>
-      <a href="#services">Services</a>
+      <div class="ap-deroule">
+        <a href="#services">Services</a>
+        <button class="ap-deroule-btn" type="button" aria-expanded="false" aria-controls="menu-services" aria-label="Liste des services"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+        <ul class="ap-deroule-menu" id="menu-services"></ul>
+      </div>
       <a href="#faq">Questions</a>
       <a href="#contact">Contact</a>
       <a class="btn btn-rouge nav-cta" data-wa="Bonjour FISCOGEF Expertise, je voudrais des renseignements sur vos services." href="#">Écrire sur WhatsApp</a>
@@ -276,6 +281,7 @@
 </a>
 
 <script src="js/data.js?v=4"></script>
-<script src="js/main.js?v=5"></script>
+<script src="js/main.js?v=6"></script>
+<script src="js/animations-pme.js?v=1" data-cartes=".carte" data-boutons=".btn, .wa-flottant" data-entete=".header" data-wa=".wa-flottant" data-bureau="(min-width: 821px)" data-sans="apparition collant doux"></script>
 </body>
 </html>
