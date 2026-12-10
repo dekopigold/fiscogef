@@ -232,3 +232,8 @@ h1, h2, h3 { line-height: 1.15; margin: 0; color: var(--marine); }
   * { transition: none !important; animation: none !important; }
 }
 .footer-mentions { white-space: pre-line; }
+
+/* Animations (css/animations-pme.css) : couleurs du cabinet */
+:root { --ap-accent: #e30722; --ap-fond: #0b2a4a; --ap-halo: rgba(10, 90, 156, .10); }
+.nav .ap-deroule-btn { color: #44566b; }
+.ap-bureau .nav .ap-deroule-menu a:hover { color: var(--marine); }

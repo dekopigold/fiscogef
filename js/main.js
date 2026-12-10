@@ -76,12 +76,17 @@
     $('#avantages').innerHTML = AVANTAGES.map(function (a) {
       return '<article class="carte">' + icone(a.icone) + '<h3>' + esc(a.titre) + '</h3><p>' + esc(a.texte) + '</p></article>';
     }).join('');
-    $('#services-liste').innerHTML = SERVICES.map(function (s) {
-      return '<article class="carte' + (s.confirme ? '' : ' a-confirmer') + '">' +
+    $('#services-liste').innerHTML = SERVICES.map(function (s, i) {
+      return '<article class="carte' + (s.confirme ? '' : ' a-confirmer') + '" id="service-' + (i + 1) + '">' +
         (s.confirme ? '' : '<span class="badge">À confirmer</span>') +
         icone(s.icone) + '<h3>' + esc(s.titre) + '</h3><p>' + esc(s.texte) + '</p>' +
         (s.lien ? '<a class="carte-lien" href="' + esc(s.lien) + '" target="_blank" rel="noopener">' + esc(s.lienTexte || 'En savoir plus →') + '</a>' : '') +
         '</article>';
+    }).join('');
+    /* menu déroulant « Services » (ordinateur) : un lien par service */
+    var menuServices = $('#menu-services');
+    if (menuServices) menuServices.innerHTML = SERVICES.map(function (s, i) {
+      return '<li><a href="#service-' + (i + 1) + '">' + esc(s.titre) + '</a></li>';
     }).join('');
     $('#etapes').innerHTML = ETAPES.map(function (e) {
       return '<li><h3>' + esc(e.titre) + '</h3><p>' + esc(e.texte) + '</p></li>';
